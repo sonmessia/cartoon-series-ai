@@ -1,0 +1,109 @@
+# Audio Configuration - The Learning Adventures
+
+theme_song:
+  title: "The Learning Adventures Theme"
+  duration: 30  # seconds
+  style: "Upbeat children's cartoon theme song"
+  tempo: "Fast and energetic"
+  key: "C major"
+
+  prompt: |
+    Catchy children's cartoon theme song, upbeat, memorable melody,
+    simple lyrics about friendship and learning, bright instrumentation,
+    sing-along style, 30 seconds, joyful and exciting,
+    featuring: drums, bass, keyboards, possibly guitar or ukulele,
+    family-friendly, energizing
+
+  lyrics: |
+    Come along on an adventure,
+    With Luna and Otto too!
+    Every day we're learning,
+    Something brand and new!
+
+    The Learning Adventures,
+    Where friends become your team,
+    Exploring worlds together,
+    Living out a dream!
+
+    (repeat chorus)
+
+  music_library:
+    happy:
+      prompt: "Upbeat, cheerful children's cartoon music, bright, playful, major key, simple melody, happy feeling"
+      tempo: "120-140 BPM"
+      instruments: ["piano", "drums", "bass", "xylophone"]
+
+    sad:
+      prompt: "Gentle, soft, sympathetic music for children's cartoon, slow tempo, minor key but not too dark, comforting"
+      tempo: "60-80 BPM"
+      instruments: ["piano", "soft strings", "flute"]
+
+    tense:
+      prompt: "Mild suspense music for children's cartoon, not scary, curious feeling, moderate tempo, playful mystery"
+      tempo: "100-120 BPM"
+      instruments: ["piano", "light percussion", "pizzicato strings"]
+
+    excited:
+      prompt: "Celebratory, energetic children's cartoon music, triumphant, fast tempo, major key, building energy"
+      tempo: "140-160 BPM"
+      instruments: ["brass", "drums", "full orchestra"]
+
+    thinking:
+      prompt: "Pensive, curious music, light and playful, wonder, moderate tempo, inquisitive feeling"
+      tempo: "90-110 BPM"
+      instruments: ["music box", "light piano", "chimes"]
+
+    calm:
+      prompt: "Peaceful, relaxing children's cartoon music, gentle, soothing, slow tempo, safe feeling"
+      tempo: "60-80 BPM"
+      instruments: ["soft pads", "gentle piano", "flute"]
+
+  sound_effects:
+    footsteps:
+      - "Light footsteps on grass"
+      - "Footsteps on wooden floor"
+      - "Running footsteps"
+
+    magical:
+      - "Gentle magic sparkle"
+      - "Magic wand wave sound"
+      - "Glowing effect"
+
+    nature:
+      - "Birds chirping"
+      - "Wind through trees"
+      - "Leaves rustling"
+      - "Water stream"
+
+    reactions:
+      - "Surprise gasp"
+      - "Giggle"
+      - "Thinking sound (hmm)"
+      - "Aww (cute sound)"
+
+    transitions:
+      - "Whoosh for scene changes"
+      - "Ding for new idea"
+      - "Sparkle for discovery"
+
+  voice_settings:
+    elevenlabs:
+      model: "eleven_multilingual_v2"
+      stability: 0.5
+      similarity_boost: 0.75
+      style: 0.5
+      use_speaker_boost: true
+
+  mixing:
+    voice_volume: 1.0
+    music_volume: 0.3
+    sfx_volume: 0.5
+
+    normalization:
+      target_lufs: -16.0
+      peak_db: -3.0
+
+  output_format:
+    format: "mp3"
+    bitrate: "192k"
+    sample_rate: 44100

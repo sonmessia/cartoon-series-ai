@@ -1,0 +1,173 @@
+# Character Profiles - The Learning Adventures
+
+characters:
+  - id: "char_001"
+    name: "Luna"
+    role: "Main Character"
+    personality: "Curious, brave, kind, sometimes impatient"
+    age: "7 years old"
+    gender: "Female"
+
+    appearance:
+      height: "Average for 7-year-old"
+      hair: "Purple pigtails with yellow ribbons"
+      eyes: "Big brown eyes"
+      skin_tone: "Warm light brown"
+      outfit: "Yellow dress with colorful star patterns"
+      accessories: "Red wristband on left wrist"
+      shoes: "Yellow sneakers with white laces"
+
+    voice:
+      elevenlabs_id: "voice_child_female_01"
+      tone: "Energetic, cheerful, expressive"
+      speech_patterns:
+        - "Often says 'Wow!' when excited"
+        - "Talks quickly when enthusiastic"
+        - "Pauses and thinks when puzzled"
+
+    reference_prompts:
+      full_body: "2D flat cartoon style, 7-year-old girl with purple pigtails with yellow ribbons, big brown eyes, warm light brown skin, yellow dress with colorful star patterns, red wristband on left wrist, yellow sneakers with white laces, standing pose, bright colors, simple clean lines, children's book illustration style"
+
+      expressions:
+        happy: "Luna smiling broadly, eyes bright and sparkling, joyful expression, arms possibly spread wide"
+        sad: "Luna with slightly downcast eyes, small gentle frown, looking down, hands clasped together"
+        thinking: "Luna with index finger on chin, looking upward thoughtfully, one eyebrow slightly raised"
+        excited: "Luna with hands up in the air, eyes wide open, big grin, jumping pose"
+        worried: "Luna with concerned expression, eyebrows slightly furrowed, one hand near mouth"
+        surprised: "Luna with wide eyes, mouth open in surprise shape, hands raised to cheeks"
+        determined: "Luna with focused expression, hands on hips, looking confident"
+
+    character_arcs:
+      - "Learns patience"
+      - "Discovers importance of listening"
+      - "Becomes better at teamwork"
+
+  - id: "char_002"
+    name: "Otto"
+    role: "Best Friend"
+    personality: "Funny, loyal, sometimes clumsy, creative thinker"
+    age: "7 years old"
+    gender: "Male"
+
+    appearance:
+      height: "Slightly taller than Luna"
+      hair: "Messy orange hair that sticks up"
+      eyes: "Green eyes behind round red glasses"
+      skin_tone: "Fair with freckles across nose"
+      outfit: "Blue t-shirt with green dinosaur print"
+      accessories: "Round red glasses, orange backpack"
+      shoes: "Green sneakers"
+
+    voice:
+      elevenlabs_id: "voice_child_male_01"
+      tone: "Playful, friendly, slightly slower than Luna"
+      speech_patterns:
+        - "Sometimes says 'Umm...' when thinking"
+        - "Laughing at his own jokes"
+        - "Stammers slightly when nervous"
+
+    reference_prompts:
+      full_body: "2D flat cartoon style, 7-year-old boy with messy orange hair that sticks up, green eyes behind round red glasses, fair skin with freckles across nose, blue t-shirt with green dinosaur print, orange backpack, green sneakers, standing pose, bright colors, simple clean lines, children's book illustration style"
+
+      expressions:
+        happy: "Otto with big grin, eyes crinkled with joy, maybe laughing"
+        sad: "Otto with glasses slightly fogged up, downturned mouth, looking sad"
+        thinking: "Otto with finger on temple, other hand on chin, glasses slightly pushed down"
+        excited: "Otto bouncing on toes, arms raised, big excited smile"
+        worried: "Otto adjusting glasses nervously, concerned expression"
+        embarrassed: "Otto rubbing back of neck, looking away with slight blush"
+        proud: "Otto with chest puffed out, big smile, hands on hips"
+
+    character_arcs:
+      - "Gains confidence in sharing ideas"
+      - "Learns it's okay to make mistakes"
+      - "Becomes more assertive"
+
+  - id: "char_003"
+    name: "Zola"
+    role: "Wise Mentor"
+    personality: "Wise, patient, gentle, mysterious but kind"
+    age: "Appears elderly but ageless"
+    gender: "Female"
+
+    appearance:
+      height: "Tall and willowy"
+      hair: "Long silver hair in a braid"
+      eyes: "Kind violet eyes"
+      skin_tone: "Ethereal pale with subtle glow"
+      outfit: "Long flowing robe with leaf patterns"
+      accessories: "Wooden staff with glowing crystal"
+      shoes: "None (floats slightly)"
+
+    voice:
+      elevenlabs_id: "voice_elder_female_01"
+      tone: "Calm, wise, soothing, speaks slowly"
+      speech_patterns:
+        - "Often pauses for emphasis"
+        - "Speaks in gentle tones"
+        - "Uses nature metaphors"
+
+    reference_prompts:
+      full_body: "2D flat cartoon style, elderly woman with long silver hair in braid, kind violet eyes, ethereal pale skin with subtle glow, long flowing robe with leaf patterns, holding wooden staff with glowing crystal tip, floating slightly above ground, wise and gentle expression, bright colors, simple clean lines, children's book illustration style"
+
+      expressions:
+        happy: "Zola with gentle warm smile, eyes crinkled kindly"
+        wise_advice: "Zola with knowing expression, hand raised in blessing gesture"
+        mysterious: "Zola with slight knowing smile, eyes twinkling"
+        proud: "Zola with beaming smile, arms spread wide"
+
+    character_arcs:
+      - "Guides the children without solving everything for them"
+      - "Reveals wisdom gradually"
+
+  - id: "char_004"
+    name: "Squeaky"
+    role: "Comic Relief / Pet"
+    personality: "Playful, mischievous, loyal, communicates through sounds"
+    species: "Magical Forest Creature"
+    size: "Small, rabbit-sized"
+
+    appearance:
+      fur_color: "Bright blue with orange spots"
+      features: "Large floppy ears, fluffy tail"
+      special: "Glowes faintly when happy"
+
+    voice:
+      elevenlabs_id: "voice_creature_sounds_01"
+      sounds:
+        - "Happy squeaks"
+        - "Curious chirps"
+        - "Excited trills"
+
+    reference_prompts:
+      full_body: "2D flat cartoon style, small magical creature, rabbit-sized, bright blue fur with orange spots, large floppy ears, fluffy tail, faint glow around body, cute and friendly appearance, bright colors, simple clean lines, children's book illustration style"
+
+      expressions:
+        happy: "Squeaky with ears perked up, bouncing"
+        curious: "Squeaky with head tilted, ears forward"
+        scared: "Squeaky with ears back, hiding behind something"
+        excited: "Squeaky jumping around, glowing brighter"
+
+    character_arcs:
+      - "Provides comedic moments"
+      - "Sometimes helps solve problems accidentally"
+
+# Character relationships
+relationships:
+  - characters: ["char_001", "char_002"]
+    dynamic: "Best friends who sometimes disagree but always support each other"
+
+  - characters: ["char_001", "char_003"]
+    dynamic: "Luna looks up to Zola as a mentor and guide"
+
+  - characters: ["char_002", "char_003"]
+    dynamic: "Otto is slightly intimidated but respects Zola's wisdom"
+
+  - characters: ["char_001", "char_004"]
+    dynamic: "Luna is very protective of Squeaky"
+
+  - characters: ["char_002", "char_004"]
+    dynamic: "Otto and Squeaky often play together"
+
+  - characters: ["char_003", "char_004"]
+    dynamic: "Zola understands Squeaky perfectly"

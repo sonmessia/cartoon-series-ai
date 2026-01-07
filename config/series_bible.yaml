@@ -1,0 +1,83 @@
+# Series Bible - The Learning Adventures
+
+series:
+  title: "The Learning Adventures"
+  tone: "Funny, educational, adventurous"
+  target_age: "6-8"
+  language: "English"
+
+  educational_goals:
+    - "Social skills"
+    - "Problem-solving"
+    - "Emotional intelligence"
+    - "Friendship"
+    - "Creativity"
+
+  taboos:
+    - "No violence"
+    - "No scary content"
+    - "No inappropriate language"
+    - "No dangerous activities children could imitate"
+    - "No discrimination or bullying"
+
+  structure:
+    intro_duration: 15  # seconds
+    outro_duration: 10  # seconds
+    scenes_per_episode: [15, 50]
+
+    # Story structure
+    three_act_structure:
+      act1_setup_ratio: 0.20      # First 20% = Setup
+      act2_conflict_ratio: 0.60   # Middle 60% = Conflict/Adventure
+      act3_resolution_ratio: 0.20  # Last 20% = Resolution
+
+  season:
+    episodes: 20
+    main_arc: "Characters learn to work together to save their magical forest"
+
+    mini_arcs:
+      - name: "Friendship mysteries"
+        episodes: [1, 5]
+        learning_focus: "Making friends and being a good friend"
+
+      - name: "Problem-solving challenges"
+        episodes: [6, 10]
+        learning_focus: "Working together to solve problems"
+
+      - name: "Emotional intelligence journey"
+        episodes: [11, 15]
+        learning_focus: "Understanding and managing feelings"
+
+      - name: "Creative adventures"
+        episodes: [16, 20]
+        learning_focus: "Using imagination and creativity"
+
+  episode_template:
+    # Standard episode structure
+    opening:
+      - "Hook: Something interesting happens"
+      - "Introduce main characters"
+      - "Present the problem/question"
+
+    middle:
+      - "Characters try different solutions"
+      - "Face obstacles (not too scary)"
+      - "Learn important lesson"
+
+    ending:
+      - "Solve the problem"
+      - "Recap what was learned"
+      - "Happy ending with friends"
+
+  character_development:
+    # Growth trajectory across season
+    luna_arc: "Luna learns to be more patient and listen to others"
+    otto_arc: "Otto becomes more confident sharing his ideas"
+    together_arc: "Both learn that teamwork makes everything better"
+
+  world_rules:
+    # Universe rules to maintain consistency
+    setting: "Magical forest near a small town"
+    magic_system: "Gentle, nature-based magic (not scary)"
+    time_period: "Modern day with magical elements"
+    technology: "Simple technology, nothing complex"

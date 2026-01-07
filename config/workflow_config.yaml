@@ -1,0 +1,87 @@
+# Cartoon Series AI - Workflow Configuration
+
+project:
+  name: "Cartoon Series AI"
+  target_duration_minutes: [2, 10]
+  target_age_group: "6-8"
+  style: "2D flat cartoon bright colors"
+
+apis:
+  openai:
+    api_key: "${OPENAI_API_KEY}"
+    model: "gpt-4o"
+    base_url: "https://api.openai.com/v1"
+
+  anthropic:
+    api_key: "${ANTHROPIC_API_KEY}"
+    model: "claude-opus-4-5-20251101"
+    base_url: "https://api.anthropic.com/v1"
+
+  elevenlabs:
+    api_key: "${ELEVENLABS_API_KEY}"
+    base_url: "https://api.elevenlabs.io/v1"
+
+  runway:
+    api_key: "${RUNWAY_API_KEY}"
+    base_url: "https://api.runwayml.com/v1"
+
+  kling:
+    api_key: "${KLING_API_KEY}"
+    base_url: "https://api.klingai.com/v1"
+
+  luma:
+    api_key: "${LUMA_API_KEY}"
+    base_url: "https://api.lumalabs.ai/v1"
+
+  flux:
+    api_key: "${FLUX_API_KEY}"
+    base_url: "https://api.flux.ai/v1"
+
+  suno:
+    api_key: "${SUNO_API_KEY}"
+    base_url: "https://api.suno.ai/v1"
+
+storage:
+  assets_path: "./assets"
+  output_path: "./output"
+  temp_path: "./temp"
+
+  # Asset storage strategy
+  reuse_assets: true
+  asset_library_format: "flat"  # flat | hierarchical
+
+quality:
+  min_vision_score: 0.85
+  max_regenerate_attempts: 3
+
+  # Quality thresholds
+  character_consistency_threshold: 0.90
+  style_consistency_threshold: 0.85
+  animation_smoothness_threshold: 0.80
+
+processing:
+  # Parallel processing settings
+  max_parallel_scenes: 5
+  batch_size: 5
+
+  # Timeout settings (seconds)
+  api_timeout: 120
+  generation_timeout: 600
+
+output:
+  video_format: "mp4"
+  video_codec: "libx264"
+  video_preset: "slow"
+  video_crf: 23
+  audio_codec: "aac"
+  audio_bitrate: "192k"
+
+  # Resolution
+  width: 1920
+  height: 1080
+  fps: 30
+
+monitoring:
+  log_level: "INFO"  # DEBUG | INFO | WARNING | ERROR
+  log_file: "logs/pipeline.log"
+  enable_metrics: true
