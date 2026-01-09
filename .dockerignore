@@ -1,0 +1,26 @@
+# Git
+.git
+.gitignore
+
+# Python rác
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+temp/
+output/
+assets/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+docker-compose.yml
+.env

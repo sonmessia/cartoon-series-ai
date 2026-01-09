@@ -1,0 +1,51 @@
+services:
+  cartoon-series-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cartoon-series-ai:latest
+    container_name: cartoon-series-ai
+    working_dir: /app
+    # Load environment variables from .env file
+    env_file:
+      - .env
+    environment:
+      # OpenAI API (for script generation)
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      # Anthropic API (alternative to OpenAI)
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      # ElevenLabs API (for voice generation)
+      - ELEVENLABS_API_KEY=${ELEVENLABS_API_KEY:-}
+      # Runway API (for video generation)
+      - RUNWAY_API_KEY=${RUNWAY_API_KEY:-}
+      # Kling AI API (alternative video generation)
+      - KLING_API_KEY=${KLING_API_KEY:-}
+      # Luma Labs API (alternative video generation)
+      - LUMA_API_KEY=${LUMA_API_KEY:-}
+      # Flux API (for image generation)
+      - FLUX_API_KEY=${FLUX_API_KEY:-}
+      # Suno API (for music generation)
+      - SUNO_API_KEY=${SUNO_API_KEY:-}
+    volumes:
+      # Mount source code for development (hot-reload)
+      - .:/app
+      # Mount output directory for generated videos
+      - ./output:/app/output
+      # Mount assets directory for persistent character/audio assets
+      - ./assets:/app/assets
+      # Mount temp directory for intermediate files
+      - ./temp:/app/temp
+      # Mount config directory for easy configuration editing
+      - ./config:/app/config
+    restart: "no"
+    healthcheck:
+      test: ["CMD", "uv", "run", "python", "main.py", "validate"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+    command: ["uv", "run", "python", "main.py", "validate"]
+    # Override command to run other tasks:
+    # produce: docker compose run --rm cartoon-series-ai uv run python main.py produce --concept "..." --episode 1
+    # batch: docker compose run --rm cartoon-series-ai uv run python main.py batch --file episodes.json
+    # suggest: docker compose run --rm cartoon-series-ai uv run python main.py suggest
